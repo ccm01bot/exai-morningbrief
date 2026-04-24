@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.exventure.shorts-scheduler</string>
+    <key>ProgramArguments</key>
+    <array>
+        <string>/opt/homebrew/bin/python3</string>
+        <string>-u</string>
+        <string>/Users/franzccm/projects/ex-venture-platform/scripts/shorts_scheduler.py</string>
+    </array>
+    <key>RunAtLoad</key>
+    <true/>
+    <key>KeepAlive</key>
+    <true/>
+    <key>StandardOutPath</key>
+    <string>/tmp/morningbrief/shorts_scheduler.log</string>
+    <key>StandardErrorPath</key>
+    <string>/tmp/morningbrief/shorts_scheduler_err.log</string>
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>PATH</key>
+        <string>/Users/franzccm/Library/Python/3.14/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin</string>
+        <key>HOME</key>
+        <string>/Users/franzccm</string>
+        <key>PYTHONPATH</key>
+        <string>/Users/franzccm/Library/Python/3.14/lib/python3.14/site-packages</string>
+        <key>GEMINI_API_KEY</key>
+        <string>AIzaSyDPjEyuJkP0OVfqDcWnHF2Y7lBZIYQl-zY</string>
+    </dict>
+</dict>
+</plist>
